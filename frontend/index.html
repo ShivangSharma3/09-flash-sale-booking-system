@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rush · Flash sale</title><link rel="stylesheet" href="css/style.css"><script defer src="js/app.js"></script></head>
+<body><header><strong>RUSH<span>✦</span></strong><nav><span>Booking simulator</span><a href="/docs">API docs ↗</a></nav></header>
+<main><section class="hero"><div><small>LIVE ELECTRONIC MUSIC</small><h1>Neon Dusk</h1><p>Saturday · 7:30 PM &nbsp; / &nbsp; Skyline Arena, Delhi</p></div>
+<svg viewBox="0 0 500 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff3af"/><stop offset="1" stop-color="#ff6949"/></linearGradient>
+<pattern id="lines" width="10" height="9" patternUnits="userSpaceOnUse"><path d="M0 0h10" stroke="#612059" stroke-width="3"/></pattern>
+<clipPath id="disk"><circle cx="280" cy="126" r="105"/></clipPath></defs>
+<circle cx="280" cy="126" r="105" fill="url(#sun)"/><path fill="url(#lines)" clip-path="url(#disk)" d="M160 107h240v112H160z"/>
+<path fill="#732479" d="M0 180L84 96l72 52 35-23 86 61 102-91 37 23 57-76 40 50v144H0"/>
+<path fill="#391643" d="M0 84l76 43 31-6 96 59 33-10 61 21 89-49 27 5 87-76v170H0"/>
+<path fill="#21102e" d="M0 90l96 72 64-2 55 35 63 8 110-26 112-65v124H0"/>
+<path fill="#ffe7ae" d="M99 32l4 13 13 4-13 4-4 13-4-13-13-4 13-4zm311 11 3 8 9 3-9 3-3 9-3-9-9-3 9-3z"/></svg></section>
+<div class="layout"><section class="panel"><div class="row"><h2>Choose your seat</h2><span id="available" role="status">Connecting…</span></div>
+<div class="legend"><span>Available</span><span>Selected</span><span>Held</span><span>Booked</span></div>
+<div class="stage">STAGE</div><div id="map"></div>
+<div class="prices"><span>A–B · ₹2,499</span><span>C–F · ₹1,499</span><span>G–J · ₹999</span></div></section>
+<aside><section class="panel"><h2>Booking details</h2><div class="ticket"><div><small>SEAT</small><b id="seat">—</b></div><div><small>TOTAL</small><b id="price">—</b></div></div>
+<p id="description">Select a seat on the map. You’ll have two minutes to complete checkout.</p>
+<button id="reserve" disabled>Hold seat</button>
+<div id="payment" hidden><label>Simulated payment<select id="outcome"><option value="approved">Approved</option><option value="declined">Declined</option><option value="lost-response">Lost response + retry</option></select></label>
+<button id="pay">Confirm booking</button></div>
+<button id="cancel" hidden>Release seat</button>
+<p id="notice" role="status"></p>
+<small>Practice event · No real charges</small></section>
+<section class="panel"><h2>My bookings</h2><div id="history"></div><p id="empty">Your holds, tickets and waitlist positions appear here.</p></section>
+</aside></div><footer>Bookings belong to this browser profile. Open a private window to try the same seat as another buyer.</footer></main>
+</body></html>
