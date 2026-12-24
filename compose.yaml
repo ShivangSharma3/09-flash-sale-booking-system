@@ -1,0 +1,7 @@
+services:
+  rush:
+    build: .
+    ports: ["127.0.0.1:8008:8008"]
+    volumes: ["bookings:/data"]
+volumes:
+  bookings:
