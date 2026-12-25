@@ -30,9 +30,10 @@ h2{font-size:20px;margin:0;letter-spacing:-.7px}
 .seats:nth-child(3),.seats:nth-child(7){margin-top:10px}
 button,select{font:inherit;cursor:pointer;border:0;border-radius:10px;color:inherit;font-weight:600}
 .seats button{background:#ebe5f5;color:#5f4776;padding:0;aspect-ratio:1.18;border-radius:8px 8px 4px 4px;border-bottom:3px solid #d7c9e7}
-.seats .held{background:#ffdb9d;color:#633b0c;border-color:#edb358}
+.seats .held{background:#ffcf87;color:#633b0c;border-color:#edb358}
 .seats .confirmed{color:white;background:#524858;border-color:#403548}
-.seats button[aria-pressed=true]{background:#6c38ae;color:white;border-color:#492876}
+.seats button[aria-pressed=true]:is(.held,.confirmed){box-shadow:0 0 0 1px white,0 0 0 3px #6c38ae}
+.seats .available[aria-pressed=true]{background:#6c38ae;color:white;border-color:#492876}
 .seats button:hover{outline:2px solid #a888d3}
 .prices{margin-bottom:0}
 aside{display:grid;gap:18px;min-width:0}
